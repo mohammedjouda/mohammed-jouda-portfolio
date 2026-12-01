@@ -251,10 +251,10 @@
       eduTitle: "Bachelor of Web Technology & Information Security",
       eduSub:
         "Palestine Technical College | Gaza, Palestine - GPA: 83.92% (Very Good / Honors)",
-      career1Role: "Backend Developer Trainee — Laravel & AI Integration",
+      career1Role: "Backend Developer — Laravel & AI Integration",
       career1Desc:
         "Intensive 120-hour program in Laravel ecosystem, decoupled AI micro-services, and enterprise SOLID patterns.",
-      career2Role: "Full Stack Developer (Trainee)",
+      career2Role: "Full Stack Developer",
       career2Desc:
         "Documented 40+ RESTful APIs (Swagger) and diagnosed query execution plans to reduce latency.",
       career3Role: "Backend Development & Web Projects",
@@ -285,7 +285,7 @@
       careerFilterFreelance: "Freelance & Projects",
       careerTimelineView: "Timeline View",
       careerGridView: "Impact Matrix",
-      careerStatusActive: "Active Trainee",
+      careerStatusActive: "Active",
       careerStatusCompleted: "Completed",
       careerStatusContract: "Project Delivery",
       careerShippedLabel: "Associated Deliverables & Case Studies:",
@@ -734,10 +734,10 @@
       eduTitle: "بكالوريوس تكنولوجيا الويب وأمن المعلومات",
       eduSub:
         "كلية فلسطين التقنية | غزة، فلسطين - معدل: 83.92% (جيد جداً مرتفع)",
-      career1Role: "متدرب تطوير Backend — Laravel ودمج الذكاء الاصطناعي",
+      career1Role: "مطور Backend — Laravel ودمج الذكاء الاصطناعي",
       career1Desc:
         "برنامج تدريبي مكثف (120+ ساعة) في منظومة Laravel، والخدمات المصغرة للذكاء الاصطناعي، وأنماط SOLID للمؤسسات.",
-      career2Role: "متدرب مطور Full Stack",
+      career2Role: "مطور Full Stack",
       career2Desc:
         "توثيق أكثر من 40 واجهة RESTful API (باستخدام Swagger) وتحليل خطط تنفيذ الاستعلامات لتقليل زمن الاستجابة.",
       career3Role: "تطوير Backend ومشاريع Web مستقلة",
@@ -768,7 +768,7 @@
       careerFilterFreelance: "العمل الحر والمشاريع",
       careerTimelineView: "المخطط الزمني",
       careerGridView: "مصفوفة الأثر",
-      careerStatusActive: "مسار تدريبي نشط",
+      careerStatusActive: "نشط حالياً",
       careerStatusCompleted: "مكتمل بنجاح",
       careerStatusContract: "تسليم مشروع",
       careerShippedLabel: "المشاريع والنماذج البرمجية المرتبطة:",
